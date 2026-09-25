@@ -1,0 +1,27 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(280 220) rotate(50) scale(540)">
+      <stop stop-color="#A855F7" stop-opacity="0.95" />
+      <stop offset="0.45" stop-color="#0F172A" />
+      <stop offset="1" stop-color="#020617" />
+    </radialGradient>
+    <linearGradient id="skin" x1="270" y1="260" x2="520" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8D7C3" />
+      <stop offset="1" stop-color="#E4B8A0" />
+    </linearGradient>
+    <linearGradient id="hair" x1="250" y1="150" x2="530" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B1B47" />
+      <stop offset="1" stop-color="#0B1020" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="400" fill="url(#bg)" />
+  <circle cx="400" cy="400" r="260" fill="#FFFFFF" fill-opacity="0.04" />
+  <circle cx="400" cy="390" r="164" fill="url(#skin)" />
+  <path d="M295 330C298 238 366 180 400 180C446 180 514 238 515 333C491 312 470 298 448 290C423 281 377 281 352 290C328 299 307 313 295 330Z" fill="url(#hair)" />
+  <path d="M305 350C312 308 338 285 399 285C460 285 487 309 495 352C508 421 482 501 400 501C318 501 293 420 305 350Z" fill="url(#hair)" opacity="0.85" />
+  <circle cx="350" cy="392" r="12" fill="#111827" />
+  <circle cx="450" cy="392" r="12" fill="#111827" />
+  <path d="M354 440C379 462 422 462 446 440" stroke="#111827" stroke-width="12" stroke-linecap="round" />
+  <path d="M212 608C260 553 322 522 400 522C478 522 540 553 588 608" stroke="white" stroke-opacity="0.08" stroke-width="20" stroke-linecap="round" />
+  <path d="M155 182C206 136 286 110 400 110C514 110 594 136 645 182" stroke="white" stroke-opacity="0.08" stroke-width="18" stroke-linecap="round" />
+</svg>
